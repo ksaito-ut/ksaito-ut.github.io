@@ -11,7 +11,9 @@
 <link href="css/bootstrap.min.css" rel="stylesheet">
 
 <link href="css/custom.css" rel="stylesheet">
-<link rel="stylesheet" href="css/main.css">
+<style>
+  body { padding-top: 60px; }
+</style>
 
 <!--<link href="css/bootstrap.min.css" rel="stylesheet">-->
 
@@ -33,61 +35,132 @@
 <body id="page-top" class="index">
   <!--<nav class="navbar navbar-default navbar-fixed-top">-->
 
-  <<nav class="navbar navbar-inverse navbar-fixed-top">
+  <nav class="navbar navbar-inverse navbar-fixed-top">
       <div class="container-fluid">
-          <!-- Brand and toggle get grouped for better mobile display -->
           <div class="navbar-header">
-              <button id="button2" type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
+              <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
                   <span class="sr-only">Toggle navigation</span>
                   <span class="icon-bar"></span>
                   <span class="icon-bar"></span>
                   <span class="icon-bar"></span>
                   <span class="icon-bar"></span>
               </button>
-              <!-- <span><a href="#"><img border="0" height="50" src="images/sapienza.png"/></a></span>
-          </div>-->
-          <a class="navbar-brand" href="index.html">Kuniaki Saito's Webpage</a>
+              <a class="navbar-brand" href="index.html">Kuniaki Saito's Webpage</a>
           </div>
-          <!-- Collect the nav links, forms, and other content for toggling -->
           <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
               <ul class="nav navbar-nav navbar-left">
-                  <li class="dropdown">
-                    <li class="page-scroll">
-                        <a href="index.html">Home</a>
-                    </li>
-                  <li class="dropdown">
-                  <!-- <a class="dropdown-toggle" data-toggle="dropdown" href="#">
-                  Publications<span class="caret"></span></a>
-                      <ul class="dropdown-menu">
-                      <li><a onclick="javascript:reset_menus();$('#tab-3-content').show();" href="index.html#publications">Selected</a></li>
-                          <li><a href="publications.html">All</a></li>
-                      </ul>
-                  </li>-->
-                  <li class="page-scroll">
-                      <a href="projects.html">Research Project</a>
-                  </li>
-                  <!-- <li class="page-scroll">
-                  <a href="index.html#advising">Advising</a>
-                  </li> -->
-                  <!-- <li class="page-scroll">
-                      <a target="_blank" href="">Grants</a>
-                  </li> -->
-
+                  <li class="page-scroll"><a href="index.html">Home</a></li>
+                  <li class="page-scroll"><a href="publications.html">Publications</a></li>
+                  <li class="page-scroll"><a href="projects.html">Research Project</a></li>
+                  <li class="page-scroll"><a href="cv.html">CV</a></li>
               </ul>
-          </div><!-- /.navbar-collapse -->
-
-      </div><!-- /.container-fluid -->
+          </div>
+      </div>
   </nav>
 
 
     <!-- Page Content -->
 	<div class="container">
 
-		<!-- Page heading -->
-    padding-top: 10px;
         <div class="row">
             <div class="col-lg-12">
                 <h2 class="page-header">Research Projects</h2>
+
+  <div class="row">
+    <div class="col-md-5">
+      <a href="https://arxiv.org/abs/2612.10121">
+        <center><p style="margin-top:40px;"><b>VideoDelta</b></p></center>
+      </a>
+    </div>
+    <div class="col-md-7">
+      <h4>VideoDelta: Benchmarking Fine-Grained Visual Change Understanding at Subsecond Timescales</h4>
+      <p><em><b>Kuniaki Saito</b>, Risa Shinoda, Yoichi Sato <b>arXiv 2026</b></em></p>
+      <p>A benchmark for understanding what changes and how it changes over subsecond intervals, with paired chronological and reverse-chronological questions.</p>
+      <a class="btn btn-primary" href="https://arxiv.org/abs/2612.10121">Paper</a>
+    </div>
+  </div>
+  <hr>
+
+  <div class="row">
+    <div class="col-md-5">
+      <a href="https://dahlian00.github.io/GROWPage/">
+        <center><p style="margin-top:40px;"><b>GROW</b></p></center>
+      </a>
+    </div>
+    <div class="col-md-7">
+      <h4>GROW: A Diagnostic Egocentric VideoQA Benchmark for Orchard Decision Reasoning</h4>
+      <p><em>Risa Shinoda, Wei Guo, Masashi Hatano, <b>Kuniaki Saito</b>, Siyao Chen, Nakamasa Inoue, Fumio Okura, Yoichi Sato <b>arXiv 2026</b></em></p>
+      <p>An egocentric VideoQA benchmark for agricultural decisions in real orchard operations, covering reasoning, visual evidence, and agricultural knowledge questions.</p>
+      <a class="btn btn-primary" href="https://arxiv.org/abs/2612.00853">Paper</a>
+      <a class="btn btn-primary" href="https://dahlian00.github.io/GROWPage/">Project</a>
+    </div>
+  </div>
+  <hr>
+
+  <div class="row">
+    <div class="col-md-5">
+      <a href="https://arxiv.org/abs/2609.34106">
+        <center><p style="margin-top:40px;"><b>SpecMatch</b></p></center>
+      </a>
+    </div>
+    <div class="col-md-7">
+      <h4>The Devil is in the Spectrum Bias: Spectrum-Balanced Feature Matching for Robust Representation Distillation</h4>
+      <p><em><b>Kuniaki Saito</b>, Yoshitaka Ushiku <b>arXiv 2026</b></em></p>
+      <p>We analyze spectral bias in L2 feature matching and propose SpecMatch, which balances reconstruction across principal directions of the teacher representation.</p>
+      <a class="btn btn-primary" href="https://arxiv.org/abs/2609.34106">Paper</a>
+    </div>
+  </div>
+  <hr>
+
+  <div class="row">
+    <div class="col-md-5">
+      <a href="https://dahlian00.github.io/HalDec-Bench-Page/">
+        <center><p style="margin-top:40px;"><b>HalDec-Bench</b></p></center>
+      </a>
+    </div>
+    <div class="col-md-7">
+      <h4>HalDec-Bench: Benchmarking Hallucination Detector in Image Captioning</h4>
+      <p><em><b>Kuniaki Saito</b>, Risa Shinoda, Shohei Tanaka, Tosho Hirasawa, Fumio Okura, Yoshitaka Ushiku <b>arXiv 2025</b></em></p>
+      <p>A benchmark for evaluating whether vision-language models can detect hallucinations in image captions, with human annotations for correctness, hallucination type, and segment-level labels.</p>
+      <a class="btn btn-primary" href="https://arxiv.org/abs/2511.20515">Paper</a>
+      <a class="btn btn-primary" href="https://dahlian00.github.io/HalDec-Bench-Page/">Project</a>
+    </div>
+  </div>
+  <hr>
+
+  <div class="row">
+    <div class="col-md-5">
+      <a href="https://ksaito-ut.github.io/captionsmiths_web/">
+        <center><p style="margin-top:40px;"><b>CaptionSmiths</b></p></center>
+      </a>
+    </div>
+    <div class="col-md-7">
+      <h4>CaptionSmiths: Flexibly Controlling Language Pattern in Image Captioning</h4>
+      <p><em><b>Kuniaki Saito</b>, Donghyun Kim, Kwanyong Park, Atsushi Hashimoto, Yoshitaka Ushiku <b>ICCV 2025 Highlight</b></em></p>
+      <p>A captioning model that continuously controls caption length, descriptiveness, and vocabulary uniqueness through interpolated conditioning vectors.</p>
+      <a class="btn btn-primary" href="https://arxiv.org/abs/2507.01409">Paper</a>
+      <a class="btn btn-primary" href="https://ksaito-ut.github.io/captionsmiths_web/">Project</a>
+      <a class="btn btn-primary" href="https://github.com/omron-sinicx/captionsmiths">Code</a>
+    </div>
+  </div>
+  <hr>
+
+  <div class="row">
+    <div class="col-md-5">
+      <a href="https://aclanthology.org/2025.naacl-long.58/">
+        <center><p style="margin-top:40px;"><b>Positional Bias in LMs</b></p></center>
+      </a>
+    </div>
+    <div class="col-md-7">
+      <h4>Where is the answer? An empirical study of positional bias for parametric knowledge extraction in language model</h4>
+      <p><em><b>Kuniaki Saito</b>, Chen-Yu Lee, Kihyuk Sohn, Yoshitaka Ushiku <b>NAACL 2025</b></em></p>
+      <p>We show that fine-tuned language models struggle to extract facts from the middle or end of training documents, and that this positional bias is tied to autoregressive training.</p>
+      <a class="btn btn-primary" href="https://aclanthology.org/2025.naacl-long.58/">Paper</a>
+      <a class="btn btn-primary" href="https://arxiv.org/abs/2402.12170">arXiv</a>
+    </div>
+  </div>
+  <hr>
+
 
 			<!-- paraphraph of text
             <div class="col-md-9">
@@ -456,7 +529,7 @@
         <footer>
             <small>
             <center>
-                © 2018 | Kuniaki Saito. Credits: AR template
+                © 2026 | Kuniaki Saito. Credits: AR template
             <a onclick="javascript:$('#credit').toggle();"><img border="0" src="images/ccby.png"/></a>
             <div style="display:none;" id="credit">[AR template available under Creative Commons CC BY 4.0 licence:
             <a href="https://github.com/dmsl/academic-responsive-template"_blank">

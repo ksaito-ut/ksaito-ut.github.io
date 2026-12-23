@@ -1,161 +1,183 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
 <meta charset="utf-8">
 <title>[ Kuniaki Saito's Webpage ]</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<!-- Font Awesome Icons -->
 <link rel="stylesheet" href="css/font-awesome.min.css">
-
-<!-- Bootstrap -->
 <link href="css/bootstrap.min.css" rel="stylesheet">
-<!--<link href="css/bootstrap.min.css" rel="stylesheet">-->
+<link rel="stylesheet" href="css/custom.css">
 
-<!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
-<!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
 <!--[if lt IE 9]>
 <script src="js/html5shiv.js"></script>
 <script src="js/respond.min.js"></script>
 <![endif]-->
 
-
-<!-- jQuery (necessary for Bootstrap's JavaScript plugins) -->
 <script src="js/jquery.min.js"></script>
-<!-- Include all compiled plugins (below), or include individual files as needed -->
 <script src="js/bootstrap.min.js"></script>
 <script src="js/menucollapse.js"></script>
 <script type="text/javascript" src="js/arrow78.js"></script>
 <script type="text/javascript" src="js/custom.js"></script>
+<style>
+  body { padding-top: 60px; }
+  .pub-item { margin-bottom: 10px; }
+</style>
+</head>
 
 <body id="page-top" class="index">
 
-<!-- Navigation -->
-
-<!-- Navigation -->
-
 <nav class="navbar navbar-inverse navbar-fixed-top">
     <div class="container-fluid">
-        <!-- Brand and toggle get grouped for better mobile display -->
         <div class="navbar-header">
-            <button id="button2" type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
+            <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
                 <span class="sr-only">Toggle navigation</span>
                 <span class="icon-bar"></span>
                 <span class="icon-bar"></span>
                 <span class="icon-bar"></span>
-                <span class="icon-bar"></span>
             </button>
-            <!-- <span><a href="#"><img border="0" height="50" src="images/sapienza.png"/></a></span>
-        </div>-->
-        <a class="navbar-brand" href="index.html">Kuniaki Saito's Webpage</a>
+            <a class="navbar-brand" href="index.html">Kuniaki Saito's Webpage</a>
         </div>
-        <!-- Collect the nav links, forms, and other content for toggling -->
         <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
-            <ul class="nav navbar-nav navbar-right">
-                <li class="dropdown">
-                  <li class="page-scroll">
-                      <a href="index.html">Home</a>
-                  </li>
-                <li class="dropdown">
-                <a class="dropdown-toggle" data-toggle="dropdown" href="#">
-                Publications<span class="caret"></span></a>
-                    <ul class="dropdown-menu">
-                    <li><a onclick="javascript:reset_menus();$('#tab-3-content').show();" href="index.html#publications">Selected</a></li>
-                        <li><a href="publications.html">All</a></li>
-                    </ul>
-                </li>
-                <li class="page-scroll">
-                    <a href="projects.html">Research Project</a>
-                </li>
-                <li class="page-scroll">
-                    <a href="index.html#awards">Awards</a>
-                </li>
-                <!-- <li class="page-scroll">
-                <a href="index.html#advising">Advising</a>
-                </li> -->
-                <!-- <li class="page-scroll">
-                    <a target="_blank" href="">Grants</a>
-                </li> -->
+            <ul class="nav navbar-nav navbar-left">
+                <li class="page-scroll"><a href="index.html">Home</a></li>
+                <li class="page-scroll"><a href="publications.html">Publications</a></li>
+                <li class="page-scroll"><a href="projects.html">Research Project</a></li>
+                <li class="page-scroll"><a href="cv.html">CV</a></li>
             </ul>
-        </div><!-- /.navbar-collapse -->
-
-    </div><!-- /.container-fluid -->
+        </div>
+    </div>
 </nav>
 
-
-<section>
-    <!-- Place this tag where you want the search results to render -->
-    <gcse:searchresults-only></gcse:searchresults-only>
-</section>
-
-
-<!-- Publication Section -->
 <section id="publications">
     <div class="container lead">
         <div style="text-align: left; margin-top:10px" class="col-md-12">
-
-            <i class="noshow" style="display:none;" id="tab-3">
-                <button class="btn btn-default btn-lg btn-block" style="display: block; width: 100%;" onclick="javascript:$('#tab-3-content').toggle();">Publications  <span class="glyphicon glyphicon-chevron-right"></span></button>
-            </i>
-            <div class="allshow" style="display:none;" id="tab-3-content">
             <hr class="star-primary">
-
             <h2>All Publications</h2>
+            <p>Computer vision, machine learning, and NLP. The list follows <a href="https://scholar.google.com/citations?user=iwrApE0AAAAJ&hl=en" target="_blank">Google Scholar</a>. * denotes equal contribution. Underlined name is mine.</p>
 
-            <h4>
-
-            </h4>
-
+            <h3>2026</h3>
             <ul>
-              <li><span class="label label-success">CVPR2019</span> <a target="_blank" href="https://arxiv.org/abs/1812.04798">"
-Strong-Weak Distribution Alignment for Adaptive Object Detection
-"</a>,<u>Kuniaki Saito</u>, Yoshitaka Ushiku, Tatsuya Harada and Kate Saenko [<a href="https://arxiv.org/abs/1812.04798">PDF</a>] [<a href="">Code(coming soon)</a>]</li>
-                 <li><span class="label label-success">ECCV2018</span> <a target="_blank" href="https://arxiv.org/abs/1804.10427v1">"Open Set Domain Adaptation by Backpropagation"</a>, <u>Kuniaki Saito</u>, Shohei Yamamoto, Yoshitaka Ushiku and Tatsuya Harada [<a href="https://arxiv.org/abs/1804.10427v1">PDF</a>] [<a href="">Code(coming soon)</a>]</li>
-
-<li><span class="label label-success">Arxiv</span> <a target="_blank" href="https://arxiv.org/abs/1806.09755">"
-Syn2Real: A New Benchmark for Synthetic-to-Real Visual Domain Adaptation"</a>, Xingchao Peng, Ben Usman, <u>Kuniaki Saito</u>, Neela Kaushik, Judy Hoffman, Kate Saenko [<a href="https://arxiv.org/abs/1806.09755">PDF</a>] </li>
-
-
-                 <li><span class="label label-success">CVPR2018 (oral)</span> <a target="_blank" href="">"Maximum Classifier Discrepancy for Unsupervised Domain  Adaptation"</a>, <u>Kuniaki Saito</u>, Kohei Watanabe, Yoshitaka Ushiku and Tatsuya Harada [<a href="https://arxiv.org/abs/1712.02560">PDF</a>]
-                 [<a href="https://mil-tokyo.github.io/MCD_DA/">Project</a>]
-                 [<a href="https://github.com/mil-tokyo/MCD_DA">Code</a>]
-                  [<a href="./images/cvpr18_poster.pdf">Poster</a>]
-                  [<a href="./images/cvpr_oral_slides.pdf">Presentation Slides</a>]
-                  <li><span class="label label-success">ICLR2018</span> <a target="_blank" href="">"Adversarial Dropout Regularization"</a>, <u>Kuniaki Saito</u>, Yoshitaka Ushiku ,Tatsuya Harada and Kate Saenko
-                    [<a href="https://arxiv.org/abs/1711.01575">PDF</a>][<a href="https://github.com/mil-tokyo/adr_da">Code</a>][<a href="http://ai.bu.edu/adr_da/index.html">Project</a>]</li>
-                    <li><span class="label label-success">ICML2017</span> <a target="_blank" href="">"Asymmetric Tri-training for Unsupervised Domain Adaptation"</a>, <u>Kuniaki Saito</u>, Yoshitaka Ushiku and Tatsuya Harada [<a href="https://arxiv.org/abs/1702.08400">PDF</a>] [<a href="https://github.com/ksaito-ut/atda">Code</a>]</li>
-
-  <li><span class="label label-success">ICME2017</span> <a target="_blank" href="">"DUALNET: DOMAIN-INVARIANT NETWORK FOR VISUAL QUESTION ANSWERING"</a>, <u>Kuniaki Saito</u>,  Andrew Shin, Yoshitaka Ushiku and Tatsuya Harada [<a href="https://www.mi.t.u-tokyo.ac.jp/assets/publication/dualnet.pdf">PDF</a>] </li>
-    <li><span class="label label-success">ICCV2017</span> <a target="_blank" href="">"Spatio-temporal Person Retrieval via Natural Language Queries"</a>, Masataka Yamaguchi, <u>Kuniaki Saito</u>, Yoshitaka Ushiku and Tatsuya Harada [<a href="https://www.mi.t.u-tokyo.ac.jp/assets/publication/Spatio-temporal_Person_Retrieval_via_Natural_Language_Queries.pdf">PDF</a>] </li>
-
-
-      <li><span class="label label-success">ICCV2017 (Workshop)</span> <a target="_blank" href="">"Deep Modality Invariant Adversarial Network for Shared Representation Learning"</a>, <u>Kuniaki Saito</u>, Yusuke Mukuta, Yoshitaka Ushiku and Tatsuya Harada [<a href="http://openaccess.thecvf.com/content_ICCV_2017_workshops/papers/w38/Saito_Deep_Modality_Invariant_ICCV_2017_paper.pdf">PDF</a>] </li>
-
+              <li class="pub-item"><span class="label label-success">arXiv 2026</span> <a target="_blank" href="https://arxiv.org/abs/2612.10121">VideoDelta: Benchmarking Fine-Grained Visual Change Understanding at Subsecond Timescales</a>, <u>Kuniaki Saito</u>, Risa Shinoda, Yoichi Sato</li>
+              <li class="pub-item"><span class="label label-success">arXiv 2026</span> <a target="_blank" href="https://arxiv.org/abs/2612.00853">GROW: A Diagnostic Egocentric VideoQA Benchmark for Orchard Decision Reasoning</a>, Risa Shinoda, Wei Guo, Masashi Hatano, <u>Kuniaki Saito</u>, Siyao Chen, Nakamasa Inoue, Fumio Okura, Yoichi Sato [<a href="https://dahlian00.github.io/GROWPage/">Project</a>]</li>
+              <li class="pub-item"><span class="label label-success">EMNLP 2026 Main Conference</span> <a target="_blank" href="https://arxiv.org/abs/2609.21521">VidOmni-Bench: A Benchmark for Fine-Grained Video Understanding via Spatio-Temporal Event Verification across Complexity and Duration</a>, Changbeen Kim, Junwon Chang, Kipyo Kim, Risa Shinoda, <u>Kuniaki Saito</u>, Donghyun Kim</li>
+              <li class="pub-item"><span class="label label-success">CoRL 2026</span> <a target="_blank" href="https://omron-sinicx.github.io/Online_Robot_Error_Detection/">Online Robot Manipulation Error Detection and Description</a>, Yung-Shun Chan, <u>Kuniaki Saito</u>, Cristian C. Beltran-Hernandez, Jeremy Siburian, Masashi Hamaya, Chun-Yi Lee [<a href="https://omron-sinicx.github.io/Online_Robot_Error_Detection/">Project</a>]</li>
+              <li class="pub-item"><span class="label label-success">CoRL 2026</span> <a target="_blank" href="https://arxiv.org/abs/2607.08974">CLAP: Direct VLM-to-VLA Adaptation via Language-Action Grounding</a>, Yuri Ishitoya, Jeremy Siburian, Masashi Hamaya, Haruto Suzuki, <u>Kuniaki Saito</u>, Toshihiko Fukushima, Cristian C. Beltran-Hernandez, Mai Nishimura [<a href="https://omron-sinicx.github.io/clap/">Project</a>] [<a href="https://github.com/omron-sinicx/clap">Code</a>]</li>
+              <li class="pub-item"><span class="label label-success">arXiv 2026</span> <a target="_blank" href="https://arxiv.org/abs/2609.34106">The Devil is in the Spectrum Bias: Spectrum-Balanced Feature Matching for Robust Representation Distillation</a>, <u>Kuniaki Saito</u>, Yoshitaka Ushiku</li>
+              <li class="pub-item"><span class="label label-success">EAAI 2026</span> <a target="_blank" href="https://doi.org/10.1016/j.engappai.2026.115558">Training-Free Label Space Alignment for Universal Domain Adaptation</a>, Dujin Lee, Sojung An, Jungmyung Wi, <u>Kuniaki Saito</u>, Donghyun Kim</li>
+              <li class="pub-item"><span class="label label-success">arXiv 2026</span> <a target="_blank" href="https://arxiv.org/abs/2606.26923">GAVEL: Grounded Caption Error Verification and Localization</a>, Zixian Gao, Atsushi Hashimoto, <u>Kuniaki Saito</u></li>
+              <li class="pub-item"><span class="label label-success">OCEANS 2026</span> <a target="_blank" href="https://doi.org/10.1109/oceans66983.2026.11617054">A Simulator for Collaborative UUV Inspection of Offshore Wind Turbines Under Dynamic Conditions</a>, Taichi Isobe, Daisuke Hisano, Atsuo Maki, Shinsuke Yasukawa, <u>Kuniaki Saito</u>, Tadashi Kozuno</li>
+              <li class="pub-item"><span class="label label-success">CVPR 2026 Highlight</span> <a target="_blank" href="https://openaccess.thecvf.com/content/CVPR2026/html/Shinoda_BioVITA_Biological_Dataset_Model_and_Benchmark_for_Visual-Textual-Acoustic_Alignment_CVPR_2026_paper.html">BioVITA: Biological Dataset, Model, and Benchmark for Visual-Textual-Acoustic Alignment</a>, Risa Shinoda, Kaede Shiohara, Nakamasa Inoue, <u>Kuniaki Saito</u>, Hiroaki Santo, Fumio Okura [<a href="https://dahlian00.github.io/BioVITA_Page/">Project</a>]</li>
+              <li class="pub-item"><span class="label label-success">arXiv 2026</span> <a target="_blank" href="https://arxiv.org/abs/2602.09501">Where-to-Unmask: Ground-Truth-Guided Unmasking Order Learning for Masked Diffusion Language Models</a>, Hikaru Asano, Tadashi Kozuno, <u>Kuniaki Saito</u>, Yukino Baba</li>
+              <li class="pub-item"><span class="label label-success">CVIU 2026</span> <a target="_blank" href="https://doi.org/10.1016/j.cviu.2025.104615">Generalized Prompt-Driven Zero-Shot Domain Adaptive Segmentation with Feature Rectification and Semantic Modulation</a>, Jinyi Li, Longyu Yang, Donghyun Kim, <u>Kuniaki Saito</u>, Kate Saenko, Stan Sclaroff, Xiaofeng Zhu, Ping Hu</li>
+              <li class="pub-item"><span class="label label-success">ICPR 2026</span> <a target="_blank" href="https://arxiv.org/abs/2601.08470">Towards Safer Mobile Agents: Scalable Generation and Evaluation of Diverse Scenarios for VLMs</a>, Takara Taniguchi, <u>Kuniaki Saito</u>, Atsushi Hashimoto</li>
             </ul>
-            </p>
+
+            <h3>2025</h3>
+            <ul>
+              <li class="pub-item"><span class="label label-success">arXiv 2025</span> <a target="_blank" href="https://arxiv.org/abs/2511.20515">HalDec-Bench: Benchmarking Hallucination Detector in Image Captioning</a>, <u>Kuniaki Saito</u>*, Risa Shinoda*, Shohei Tanaka, Tosho Hirasawa, Fumio Okura, Yoshitaka Ushiku [<a href="https://dahlian00.github.io/HalDec-Bench-Page/">Project</a>]</li>
+              <li class="pub-item"><span class="label label-success">ICCV 2025 Highlight</span> <a target="_blank" href="https://arxiv.org/abs/2507.01409">CaptionSmiths: Flexibly Controlling Language Pattern in Image Captioning</a>, <u>Kuniaki Saito</u>, Donghyun Kim, Kwanyong Park, Atsushi Hashimoto, Yoshitaka Ushiku [<a href="https://ksaito-ut.github.io/captionsmiths_web/">Project</a>] [<a href="https://github.com/omron-sinicx/captionsmiths">Code</a>]</li>
+              <li class="pub-item"><span class="label label-success">ICCVW 2025</span> <a target="_blank" href="https://openaccess.thecvf.com/content/ICCV2025W/CVAMD/html/Yamagishi_PMC-Vid_A_Large-Scale_Biomedical_Video_Captioning_Dataset_ICCVW_2025_paper.html">PMC-Vid: A Large-Scale Biomedical Video Captioning Dataset</a>, Yosuke Yamagishi, <u>Kuniaki Saito</u>, Atsushi Hashimoto, Yoshitaka Ushiku</li>
+              <li class="pub-item"><span class="label label-success">NAACL 2025</span> <a target="_blank" href="https://aclanthology.org/2025.naacl-long.58/">Where is the answer? An empirical study of positional bias for parametric knowledge extraction in language model</a>, <u>Kuniaki Saito</u>, Chen-Yu Lee, Kihyuk Sohn, Yoshitaka Ushiku</li>
+              <li class="pub-item"><span class="label label-success">ICLR 2025</span> <a target="_blank" href="https://arxiv.org/abs/2412.02856">Is Large-Scale Pretraining the Secret to Good Domain Generalization?</a>, Piotr Teterwak, <u>Kuniaki Saito</u>, Theodoros Tsiligkaridis, Bryan A. Plummer, Kate Saenko</li>
+              <li class="pub-item"><span class="label label-success">WACV 2025</span> <a target="_blank" href="https://arxiv.org/abs/2304.01973">ERM++: An Improved Baseline for Domain Generalization</a>, Piotr Teterwak, <u>Kuniaki Saito</u>, Theodoros Tsiligkaridis, Kate Saenko, Bryan A. Plummer [<a href="https://github.com/piotr-teterwak/erm_plusplus">Code</a>]</li>
+              <li class="pub-item"><span class="label label-success">MICCAI 2025</span> <a target="_blank" href="https://arxiv.org/abs/2509.18284">Learning Contrastive Multimodal Fusion with Improved Modality Dropout for Disease Detection and Prediction</a>, Yi Gu, <u>Kuniaki Saito</u>, Jiaxin Ma [<a href="https://github.com/omron-sinicx/medical-modality-dropout">Code</a>]</li>
+              <li class="pub-item"><span class="label label-success">TSD 2025</span> <a target="_blank" href="https://doi.org/10.1007/978-3-032-02551-7_9">CRNLI: A Textual Entailment Dataset in the Chemistry Domain</a>, Chenhao Chen, Taiga Masuda, Yoshitaka Ushiku, Shohei Tanaka, <u>Kuniaki Saito</u>, Tsubasa Hirakawa, Takayoshi Yamashita, Hironobu Fujiyoshi</li>
+              <li class="pub-item"><span class="label label-success">JASNAOE 2025</span> A Simulator for the Automated Inspection of Offshore Wind Power Plants with LLMs and VLMs, Taichi Isobe, Tadashi Kozuno, <u>Kuniaki Saito</u>, Daisuke Hisano, Atsuo Maki</li>
+            </ul>
+
+            <h3>2024</h3>
+            <ul>
+              <li class="pub-item"><span class="label label-success">ECCV 2024</span> <a target="_blank" href="https://arxiv.org/abs/2407.15296">Weak-to-Strong Compositional Learning from Generative Models for Language-Based Object Detection</a>, Kwanyong Park, <u>Kuniaki Saito</u>, Donghyun Kim</li>
+              <li class="pub-item"><span class="label label-success">CVPRW 2024</span> <a target="_blank" href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=iwrApE0AAAAJ&citation_for_view=iwrApE0AAAAJ:mVmsd5A6BfQC">Learning Compositional Language-based Object Detection with Diffusion-based Synthetic Data</a>, Kwanyong Park, <u>Kuniaki Saito</u>, Donghyun Kim</li>
+              <li class="pub-item"><span class="label label-success">arXiv 2024</span> <a target="_blank" href="https://arxiv.org/abs/2412.17606">SBS Figures: Pre-training Figure QA from Stage-by-Stage Synthesized Images</a>, Risa Shinoda, <u>Kuniaki Saito</u>, Shohei Tanaka, Tosho Hirasawa, Yoshitaka Ushiku [<a href="https://omron-sinicx.github.io/SBSFiguresPage/">Project</a>]</li>
+              <li class="pub-item"><span class="label label-success">SDP 2024</span> <a target="_blank" href="https://aclanthology.org/2024.sdp-1.5/">Toward Structured Related Work Generation with Novelty Statements</a>, Kazuya Nishimura, <u>Kuniaki Saito</u>, Tosho Hirasawa, Yoshitaka Ushiku [<a href="https://github.com/omron-sinicx/STRoGeNS">Code</a>]</li>
+            </ul>
+
+            <h3>2023</h3>
+            <ul>
+              <li class="pub-item"><span class="label label-success">CVPR 2023</span> <a target="_blank" href="https://arxiv.org/abs/2302.03084">Pic2Word: Mapping Pictures to Words for Zero-shot Composed Image Retrieval</a>, <u>Kuniaki Saito</u>, Kihyuk Sohn, Xiang Zhang, Chun-Liang Li, Chen-Yu Lee, Kate Saenko, Tomas Pfister</li>
+              <li class="pub-item"><span class="label label-success">CVPR 2023</span> <a target="_blank" href="https://arxiv.org/abs/2206.01125">Prefix Conditioning Unifies Language and Label Supervision</a>, <u>Kuniaki Saito</u>, Kihyuk Sohn, Xiang Zhang, Chun-Liang Li, Chen-Yu Lee, Kate Saenko, Tomas Pfister</li>
+              <li class="pub-item"><span class="label label-success">arXiv 2023</span> <a target="_blank" href="https://arxiv.org/abs/2303.14744">Mind the Backbone: Minimizing Backbone Distortion for Robust Object Detection</a>, <u>Kuniaki Saito</u>, Donghyun Kim, Piotr Teterwak, Rogerio Feris, Kate Saenko [<a href="http://ai.bu.edu/mind_back/">Project</a>] [<a href="https://github.com/VisionLearningGroup/mind_back">Code</a>]</li>
+              <li class="pub-item"><span class="label label-success">Thesis 2023</span> <a target="_blank" href="https://hdl.handle.net/2144/49271">Towards Open-World Image Recognition</a>, <u>Kuniaki Saito</u>. Ph.D. dissertation, Boston University.</li>
+            </ul>
+
+            <h3>2022</h3>
+            <ul>
+              <li class="pub-item"><span class="label label-success">ECCV 2022</span> <a target="_blank" href="https://arxiv.org/abs/2112.01698">Learning to Detect Every Thing in an Open World</a>, <u>Kuniaki Saito</u>, Ping Hu, Trevor Darrell, Kate Saenko [<a href="https://ksaito-ut.github.io/openworld_ldet/">Project</a>] [<a href="https://github.com/ksaito-ut/openworld_ldet">Code</a>]</li>
+              <li class="pub-item"><span class="label label-success">NeurIPS 2021 Comp.</span> <a target="_blank" href="https://arxiv.org/abs/2107.11011">VisDA-2021 Competition: Universal Domain Adaptation to Improve Performance on Out-of-Distribution Data</a>, Dina Bashkirova, Dan Hendrycks, Donghyun Kim, Samarth Mishra, Kate Saenko, <u>Kuniaki Saito</u>, Piotr Teterwak, Ben Usman, et al.</li>
+            </ul>
+
+            <h3>2021</h3>
+            <ul>
+              <li class="pub-item"><span class="label label-success">NeurIPS 2021</span> <a target="_blank" href="https://arxiv.org/abs/2105.14148">OpenMatch: Open-set Consistency Regularization for Semi-supervised Learning with Outliers</a>, <u>Kuniaki Saito</u>, Donghyun Kim, Kate Saenko [<a href="https://github.com/VisionLearningGroup/OP_Match">Code</a>]</li>
+              <li class="pub-item"><span class="label label-success">ICCV 2021</span> <a target="_blank" href="https://arxiv.org/abs/2104.03344">OVANet: One-vs-All Network for Universal Domain Adaptation</a>, <u>Kuniaki Saito</u>, Kate Saenko [<a href="research/OVANet.html">Project</a>] [<a href="https://github.com/VisionLearningGroup/OVANet">Code</a>]</li>
+              <li class="pub-item"><span class="label label-success">ICCV 2021</span> <a target="_blank" href="https://arxiv.org/abs/2108.10860">Tune it the Right Way: Unsupervised Validation of Domain Adaptation via Soft Neighborhood Density</a>, <u>Kuniaki Saito</u>, Donghyun Kim, Piotr Teterwak, Stan Sclaroff, Trevor Darrell, Kate Saenko [<a href="research/SND.html">Project</a>] [<a href="https://github.com/VisionLearningGroup/SND">Code</a>]</li>
+              <li class="pub-item"><span class="label label-success">ICCV 2021</span> <a target="_blank" href="https://openaccess.thecvf.com/content/ICCV2021/html/Kim_CDS_Cross-Domain_Self-Supervised_Pre-Training_ICCV_2021_paper.html">CDS: Cross-Domain Self-supervised Pre-training</a>, Donghyun Kim, <u>Kuniaki Saito</u>, Tae-Hyun Oh, Bryan A. Plummer, Stan Sclaroff, Kate Saenko [<a href="https://github.com/VisionLearningGroup/CDS">Code</a>]</li>
+              <li class="pub-item"><span class="label label-success">ICCVW 2021</span> <a target="_blank" href="https://arxiv.org/abs/2008.00348">Self-supervised Visual Attribute Learning for Fashion Compatibility</a>, Donghyun Kim, <u>Kuniaki Saito</u>, Samarth Mishra, Stan Sclaroff, Kate Saenko, Bryan A. Plummer</li>
+              <li class="pub-item"><span class="label label-success">MVA 2021</span> <a target="_blank" href="https://doi.org/10.23919/mva51890.2021.9511365">Weakly Supervised Domain Adaptation using Super-pixel Labeling for Semantic Segmentation</a>, Masaki Yamazaki, Xingchao Peng, <u>Kuniaki Saito</u>, Ping Hu, Kate Saenko, Yasuhiro Taniguchi</li>
+            </ul>
+
+            <h3>2020</h3>
+            <ul>
+              <li class="pub-item"><span class="label label-success">NeurIPS 2020</span> <a target="_blank" href="https://arxiv.org/abs/2002.07953">Universal Domain Adaptation through Self-Supervision</a>, <u>Kuniaki Saito</u>, Donghyun Kim, Stan Sclaroff, Kate Saenko [<a href="research/DANCE.html">Project</a>] [<a href="https://github.com/VisionLearningGroup/DANCE">Code</a>]</li>
+              <li class="pub-item"><span class="label label-success">ECCV 2020</span> <a target="_blank" href="https://arxiv.org/abs/2007.07431">COCO-FUNIT: Few-Shot Unsupervised Image Translation with a Content Conditioned Style Encoder</a>, <u>Kuniaki Saito</u>, Kate Saenko, Ming-Yu Liu [<a href="https://nvlabs.github.io/COCO-FUNIT/">Project</a>]</li>
+              <li class="pub-item"><span class="label label-success">AAAI 2020</span> <a target="_blank" href="https://arxiv.org/abs/1909.03493">MULE: Multimodal Universal Language Embedding</a>, Donghyun Kim, <u>Kuniaki Saito</u>, Kate Saenko, Stan Sclaroff, Bryan A. Plummer</li>
+              <li class="pub-item"><span class="label label-success">Book chapter 2020</span> <a target="_blank" href="https://doi.org/10.1007/978-3-030-45529-3_10">Adversarial Learning Approach for Open Set Domain Adaptation</a>, <u>Kuniaki Saito</u>, Shohei Yamamoto, Yoshitaka Ushiku, Tatsuya Harada. In <i>Domain Adaptation in Computer Vision with Deep Learning</i>.</li>
+            </ul>
+
+            <h3>2019</h3>
+            <ul>
+              <li class="pub-item"><span class="label label-success">ICCV 2019</span> <a target="_blank" href="https://arxiv.org/abs/1904.06487">Semi-supervised Domain Adaptation via Minimax Entropy</a>, <u>Kuniaki Saito</u>, Donghyun Kim, Stan Sclaroff, Trevor Darrell, Kate Saenko [<a href="research/MME2019.html">Project</a>] [<a href="https://github.com/VisionLearningGroup/SSDA_MME">Code</a>]</li>
+              <li class="pub-item"><span class="label label-success">CVPR 2019</span> <a target="_blank" href="https://arxiv.org/abs/1812.04798">Strong-Weak Distribution Alignment for Adaptive Object Detection</a>, <u>Kuniaki Saito</u>, Yoshitaka Ushiku, Tatsuya Harada, Kate Saenko [<a href="research/CVPR2019.html">Project</a>] [<a href="https://github.com/VisionLearningGroup/DA_Detection">Code</a>]</li>
+              <li class="pub-item"><span class="label label-success">ITEJ 2019</span> <a target="_blank" href="https://doi.org/10.3169/itej.73.100">Transfer Learning in Image Recognition</a> (画像認識における転移学習), <u>Kuniaki Saito</u></li>
+            </ul>
+
+            <h3>2018</h3>
+            <ul>
+              <li class="pub-item"><span class="label label-success">CVPR 2018 oral</span> <a target="_blank" href="https://arxiv.org/abs/1712.02560">Maximum Classifier Discrepancy for Unsupervised Domain Adaptation</a>, <u>Kuniaki Saito</u>, Kohei Watanabe, Yoshitaka Ushiku, Tatsuya Harada [<a href="https://mil-tokyo.github.io/MCD_DA/">Project</a>] [<a href="https://github.com/mil-tokyo/MCD_DA">Code</a>]</li>
+              <li class="pub-item"><span class="label label-success">ECCV 2018</span> <a target="_blank" href="https://arxiv.org/abs/1804.10427">Open Set Domain Adaptation by Backpropagation</a>, <u>Kuniaki Saito</u>, Shohei Yamamoto, Yoshitaka Ushiku, Tatsuya Harada [<a href="https://github.com/ksaito-ut/OPDA_BP">Code</a>]</li>
+              <li class="pub-item"><span class="label label-success">ICLR 2018</span> <a target="_blank" href="https://arxiv.org/abs/1711.01575">Adversarial Dropout Regularization</a>, <u>Kuniaki Saito</u>, Yoshitaka Ushiku, Tatsuya Harada, Kate Saenko [<a href="https://github.com/mil-tokyo/adr_da">Code</a>]</li>
+              <li class="pub-item"><span class="label label-success">ECCVW 2018</span> <a target="_blank" href="https://arxiv.org/abs/1812.04351">Multichannel Semantic Segmentation with Unsupervised Domain Adaptation</a>, Kohei Watanabe, <u>Kuniaki Saito</u>, Yoshitaka Ushiku, Tatsuya Harada</li>
+              <li class="pub-item"><span class="label label-success">ECCVW 2018</span> Generalized Bayesian Canonical Correlation Analysis with Missing Modalities, Toshihiko Matsuura, <u>Kuniaki Saito</u>, Yoshitaka Ushiku, Tatsuya Harada</li>
+              <li class="pub-item"><span class="label label-success">arXiv 2018</span> <a target="_blank" href="https://arxiv.org/abs/1806.09755">Syn2Real: A New Benchmark for Synthetic-to-Real Visual Domain Adaptation</a>, Xingchao Peng, Ben Usman, <u>Kuniaki Saito</u>, Neela Kaushik, Judy Hoffman, Kate Saenko</li>
+              <li class="pub-item"><span class="label label-success">arXiv 2018</span> <a target="_blank" href="https://arxiv.org/abs/1812.07405">TWINs: Two Weighted Inconsistency-reduced Networks for Partial Domain Adaptation</a>, Toshihiko Matsuura, <u>Kuniaki Saito</u>, Tatsuya Harada</li>
+            </ul>
+
+            <h3>2017</h3>
+            <ul>
+              <li class="pub-item"><span class="label label-success">ICML 2017</span> <a target="_blank" href="https://arxiv.org/abs/1702.08400">Asymmetric Tri-training for Unsupervised Domain Adaptation</a>, <u>Kuniaki Saito</u>, Yoshitaka Ushiku, Tatsuya Harada [<a href="https://github.com/ksaito-ut/atda">Code</a>]</li>
+              <li class="pub-item"><span class="label label-success">ICCV 2017</span> <a target="_blank" href="https://arxiv.org/abs/1704.07945">Spatio-temporal Person Retrieval via Natural Language Queries</a>, Masataka Yamaguchi, <u>Kuniaki Saito</u>, Yoshitaka Ushiku, Tatsuya Harada</li>
+              <li class="pub-item"><span class="label label-success">ICME 2017</span> <a target="_blank" href="https://arxiv.org/abs/1606.06108">DualNet: Domain-Invariant Network for Visual Question Answering</a>, <u>Kuniaki Saito</u>, Andrew Shin, Yoshitaka Ushiku, Tatsuya Harada</li>
+              <li class="pub-item"><span class="label label-success">ICCVW 2017</span> Deep Modality Invariant Adversarial Network for Shared Representation Learning, <u>Kuniaki Saito</u>, Yusuke Mukuta, Yoshitaka Ushiku, Tatsuya Harada</li>
+              <li class="pub-item"><span class="label label-success">arXiv 2017</span> <a target="_blank" href="https://arxiv.org/abs/1710.11549">Melody Generation for Pop Music via Word Representation of Musical Properties</a>, Andrew Shin, Leopold Crestel, Hiroharu Kato, <u>Kuniaki Saito</u>, Katsunori Ohnishi, Masataka Yamaguchi, Masahiro Nakawaki, Yoshitaka Ushiku, Tatsuya Harada</li>
+            </ul>
+
+            <h3>2016</h3>
+            <ul>
+              <li class="pub-item"><span class="label label-success">arXiv 2016</span> <a target="_blank" href="https://arxiv.org/abs/1612.07976">DeMIAN: Deep Modality Invariant Adversarial Network</a>, <u>Kuniaki Saito</u>, Yusuke Mukuta, Yoshitaka Ushiku, Tatsuya Harada</li>
+            </ul>
+
+            <h3>Patents</h3>
+            <ul>
+              <li class="pub-item"><span class="label label-success">US Patent 2025</span> Content-aware style encoding using neural networks, Ming-Yu Liu, <u>Kuniaki Saito</u>. US 12,505,595.</li>
+              <li class="pub-item"><span class="label label-success">US App. 2026</span> Mapping images to words for composed image retrieval, Kihyuk Sohn, <u>Kuniaki Saito</u>, Xiang Zhang, Chen-Yu Lee, Chun-Liang Li, Tomas Pfister. US Patent App. 19/148,483.</li>
+            </ul>
             </div>
         </div>
     </div>
 </section>
 
-
-
 <hr class="star-primary">
 <footer>
     <small>
     <center>
-        © 2018 | Kuniaki Saito. Credits: AR template
+        © 2026 | Kuniaki Saito. Credits: AR template
     <a onclick="javascript:$('#credit').toggle();"><img border="0" src="images/ccby.png"/></a>
-    <div style="display:none;" id="credit">[AR template available under Creative Commons CC BY 4.0 licence:
-    <a href="https://github.com/dmsl/academic-responsive-template"_blank">
-        https://github.com/dmsl/academic-responsive-template
-    </a> ]
-    </div>
     </center>
     </small>
 </footer>
 
 </body>
-
 </html>
